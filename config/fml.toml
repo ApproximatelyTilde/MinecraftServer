@@ -11,4 +11,7 @@ earlyWindowFBScale = 1
 earlyWindowMaximized = false
 earlyWindowSkipGLVersions = []
 earlyWindowSquir = false
-dependencyOverrides = {}
+
+[dependencyOverrides]
+	sable = ["-scalablelux"]
+	sable_scalablelux_compat = ["-scalablelux"]
